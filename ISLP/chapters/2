@@ -10,3 +10,9 @@
 
 
 # Chapter 2. Statistical Learning
+
+In real world, given a input datum $(X_1,dots,X_n)$, there is some relationship $Y=f(X)+\epsilon$ between that input and its output.
+Here, error term $epsilon$ has mean zero.
+
+We never know the exact form. Thus we use SL to estimate the function $f$.
+
